@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="dominio/dominio.csproj" Id="1ebb8a4d-b08f-42a8-bdc6-56757295950f" />
+  <Project Path="negocio/negocio.csproj" Id="caedf49e-dc3c-4572-8943-a0fca1415f22" />
+  <Project Path="presentacion/presentacion.csproj" Id="31e79922-d6c1-4354-8a4d-85ccd58762cd" />
+  <Project Path="TPFinalNivel2_Pardo.Helper/TPFinalNivel2_Pardo.Helper.csproj" Id="fed34e45-63ec-4f5f-ae18-0eb7ebf6f828" />
+</Solution>

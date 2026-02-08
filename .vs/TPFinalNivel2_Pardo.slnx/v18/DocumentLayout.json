@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rober i7\\Documents\\Curso C# Nivel 2\\TPFinalNivel2_Pardo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31E79922-D6C1-4354-8A4D-85CCD58762CD}|presentacion\\presentacion.csproj|c:\\users\\rober i7\\documents\\curso c# nivel 2\\tpfinalnivel2_pardo\\presentacion\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31E79922-D6C1-4354-8A4D-85CCD58762CD}|presentacion\\presentacion.csproj|solutionrelative:presentacion\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E79922-D6C1-4354-8A4D-85CCD58762CD}|presentacion\\presentacion.csproj|c:\\users\\rober i7\\documents\\curso c# nivel 2\\tpfinalnivel2_pardo\\presentacion\\frmaltaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31E79922-D6C1-4354-8A4D-85CCD58762CD}|presentacion\\presentacion.csproj|solutionrelative:presentacion\\frmaltaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAltaArticulo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Rober i7\\Documents\\Curso C# Nivel 2\\TPFinalNivel2_Pardo\\presentacion\\frmAltaArticulo.cs",
+              "RelativeDocumentMoniker": "presentacion\\frmAltaArticulo.cs",
+              "ToolTip": "C:\\Users\\Rober i7\\Documents\\Curso C# Nivel 2\\TPFinalNivel2_Pardo\\presentacion\\frmAltaArticulo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "presentacion\\frmAltaArticulo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:54:10.813Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmArticulos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Rober i7\\Documents\\Curso C# Nivel 2\\TPFinalNivel2_Pardo\\presentacion\\frmArticulos.cs",
+              "RelativeDocumentMoniker": "presentacion\\frmArticulos.cs",
+              "ToolTip": "C:\\Users\\Rober i7\\Documents\\Curso C# Nivel 2\\TPFinalNivel2_Pardo\\presentacion\\frmArticulos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "presentacion\\frmArticulos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:30:32.854Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

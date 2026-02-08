@@ -1,0 +1,6 @@
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\TPFinalNivel2_Pardo.Helper\bin\Debug\TPFinalNivel2_Pardo.Helper.dll
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\TPFinalNivel2_Pardo.Helper\bin\Debug\TPFinalNivel2_Pardo.Helper.pdb
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\TPFinalNivel2_Pardo.Helper\obj\Debug\TPFinalNivel2_Pardo.Helper.csproj.AssemblyReference.cache
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\TPFinalNivel2_Pardo.Helper\obj\Debug\TPFinalNivel2_Pardo.Helper.csproj.CoreCompileInputs.cache
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\TPFinalNivel2_Pardo.Helper\obj\Debug\TPFinalNivel2_Pardo.Helper.dll
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\TPFinalNivel2_Pardo.Helper\obj\Debug\TPFinalNivel2_Pardo.Helper.pdb

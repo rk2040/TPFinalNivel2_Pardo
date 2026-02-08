@@ -1,0 +1,6 @@
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\dominio\bin\Debug\dominio.dll
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\dominio\bin\Debug\dominio.pdb
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\dominio\obj\Debug\dominio.csproj.AssemblyReference.cache
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\dominio\obj\Debug\dominio.csproj.CoreCompileInputs.cache
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\dominio\obj\Debug\dominio.dll
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\dominio\obj\Debug\dominio.pdb

@@ -1,0 +1,9 @@
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\negocio\bin\Debug\negocio.dll
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\negocio\bin\Debug\negocio.pdb
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\negocio\bin\Debug\dominio.dll
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\negocio\bin\Debug\dominio.pdb
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\negocio\obj\Debug\negocio.csproj.AssemblyReference.cache
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\negocio\obj\Debug\negocio.csproj.CoreCompileInputs.cache
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\negocio\obj\Debug\negocio.csproj.Up2Date
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\negocio\obj\Debug\negocio.dll
+C:\Users\Rober i7\Documents\Curso C# Nivel 2\TPFinalNivel2_Pardo\negocio\obj\Debug\negocio.pdb
